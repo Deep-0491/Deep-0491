@@ -2,7 +2,7 @@
 
 **Software Developer · Full-Stack Development · UI/UX Design**
 
-Software developer and founder of **DeepVerse**, focused on building practical, well-structured web applications and digital experiences. I work across frontend development, backend integrations, authentication, databases, and user-centered UI/UX.
+Software developer and founder of **DeepVerse**, focused on building practical, well-structured web applications and digital experiences. I work across frontend development, backend integrations, authentication, databases, and user-centered UI/UX, and am available through DeepVerse for freelance website development and UI/UX design projects.
 
 ---
 
@@ -52,14 +52,14 @@ A full-stack single-store grocery shopping and Click & Collect application with 
 - **Stack:** `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Zustand` · `Firebase Auth` · `Cloud Firestore` · `Cloudflare Workers` · `Cloudflare Pages`
 
 ### 2. FitFlow Strength Club — *Frontend Concept Project*
-[Live Demo](https://fitflow-strength-club.vercel.app/)
+[Live Demo](https://fitflow-strength-club.vercel.app/) · [GitHub Repository](https://github.com/Deep-0491/FitFlow-Strength-Club)
 
 A responsive fitness club website concept featuring training program showcases, trainer spotlight modals, an interactive Monthly/Quarterly/Yearly membership billing switcher, a filterable gallery lightbox, and client-side validated demo enquiry forms. *(Frontend-only concept; no real backend booking or payment functionality is connected.)*
 
 - **Stack:** `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Framer Motion` · `React Router` · `React Hook Form` · `Zod`
 
 ### 3. SAVORÉ Restaurant — *Frontend Concept Project*
-[Live Demo](https://savor-restaurant-website.vercel.app/)
+[Live Demo](https://savor-restaurant-website.vercel.app/) · [GitHub Repository](https://github.com/Deep-0491/SAVOR-RESTAURANT-WEBSITE)
 
 An editorial restaurant website concept featuring interactive trilingual language switching (**English**, **हिन्दी**, **मराठी**), categorized signature menu filtering, a chef tasting course selector, an interactive gallery lightbox, and a client-side validated table reservation demo. *(Frontend-only concept; no real backend booking or payment functionality is connected.)*
 
